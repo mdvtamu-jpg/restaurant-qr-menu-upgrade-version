@@ -1,0 +1,43 @@
+{
+  "entities": {
+    "DishStats": {
+      "title": "Dish Stats",
+      "description": "Public statistics for a dish",
+      "type": "object",
+      "properties": {
+        "likesCount": {
+          "type": "number"
+        }
+      },
+      "required": ["likesCount"]
+    },
+    "Comment": {
+      "title": "Comment",
+      "description": "User review or comment for a dish",
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "authorName": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "number",
+          "description": "Server timestamp"
+        }
+      },
+      "required": ["text", "authorName", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/dish_stats/{dishId}": {
+      "schema": { "$ref": "#/entities/DishStats" },
+      "description": "Stores the aggregated likes and review data for a dish."
+    },
+    "/dishes/{dishId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/Comment" },
+      "description": "Stores individual comments/reviews for a specific dish."
+    }
+  }
+}

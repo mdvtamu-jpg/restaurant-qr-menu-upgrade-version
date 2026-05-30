@@ -1,0 +1,6 @@
+{
+  "name": "Himalayan Hearth - Luxury QR Menu",
+  "description": "Premium Table-Side QR Menu for Dark Luxury Himalayan kitchens, featuring interactive Momo variables, custom spices, Nepalese cultural narrative cards, and dinner guest group sync simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
